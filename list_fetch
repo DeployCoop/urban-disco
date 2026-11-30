@@ -12,6 +12,5 @@ helm fetch --untar open-telemetry/opentelemetry-demo
 helm fetch --untar prometheus-community/kube-prometheus-stack 
 helm fetch --untar --prov openproject/openproject 
 helm fetch --untar traefik/traefik 
-helm fetch --untar seaweedfs/seaweedfs
 # helm fetch --untar headscale/headscale
 helm fetch --untar antmedia/antmedia
