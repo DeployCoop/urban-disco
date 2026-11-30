@@ -5,10 +5,7 @@
 test_env
 
 main () {
-  src/vigil.sh
 
-  fetch_wrapper 'supabase-kubernetes' 'https://github.com/supabase-community/supabase-kubernetes.git'
-  fetch_wrapper 'FOSSBilling-charts' 'https://github.com/joshuacox/FOSSBilling-charts.git'
   fetch_wrapper 'helm-drupal' 'https://github.com/drupalwxt/helm-drupal.git'
   fetch_wrapper 'garage' 'https://git.deuxfleurs.fr/Deuxfleurs/garage'
   fetch_wrapper 'cvat' 'https://github.com/cvat-ai/cvat'
@@ -19,16 +16,7 @@ main () {
   cd ${FETCHR_CACHE}/helm-drupal/charts
   git pull
   cp -av solr    ${URBAN_DISCO_BASE_PATH}/charts/
-  cp -av drupal  ${URBAN_DISCO_BASE_PATH}/charts/
   cp -av varnish ${URBAN_DISCO_BASE_PATH}/charts/
-  cd ${FETCHR_CACHE}/supabase-kubernetes
-  git pull
-  cd ${FETCHR_CACHE}/supabase-kubernetes/charts
-  cp -av supabase ${URBAN_DISCO_BASE_PATH}/charts/
-  cd ${FETCHR_CACHE}/FOSSBilling-charts
-  git pull
-  cp -av ${FETCHR_CACHE}/FOSSBilling-charts ${URBAN_DISCO_BASE_PATH}/charts/FOSSBilling
-  rm -Rf ${URBAN_DISCO_BASE_PATH}/charts/FOSSBilling/.git
   cd ${FETCHR_CACHE}/garage
   git pull
   cp -av ${FETCHR_CACHE}/garage/script/helm/garage ${URBAN_DISCO_BASE_PATH}/charts/
