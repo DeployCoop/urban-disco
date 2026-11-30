@@ -16,4 +16,3 @@ helm repo add seaweedfs https://seaweedfs.github.io/seaweedfs/helm
 # helm repo add headscale https://raw.githubusercontent.com/Kapernikov/headscale-helm/main/headscale
 helm repo add antmedia https://ant-media.github.io/helm
 helm repo add kubevela https://kubevela.github.io/charts/
-helm repo add bitnami https://charts.bitnami.com/bitnami
