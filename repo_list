@@ -5,12 +5,9 @@ helm repo add ingress-nginx  https://kubernetes.github.io/ingress-nginx
 helm repo add jetstack https://charts.jetstack.io
 helm repo add nats https://nats-io.github.io/k8s/helm/charts/
 helm repo add openbao https://openbao.github.io/openbao-helm
-helm repo add openproject https://charts.openproject.org
 helm repo add opensearch https://opensearch-project.github.io/helm-charts/
 helm repo add opensearch-operator https://opensearch-project.github.io/opensearch-k8s-operator/
 helm repo add open-telemetry https://open-telemetry.github.io/opentelemetry-helm-charts
-helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
-helm repo add traefik https://traefik.github.io/charts
 helm repo add haproxytech https://haproxytech.github.io/helm-charts
 helm repo add seaweedfs https://seaweedfs.github.io/seaweedfs/helm
 # helm repo add headscale https://raw.githubusercontent.com/Kapernikov/headscale-helm/main/headscale
