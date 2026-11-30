@@ -9,6 +9,5 @@ helm fetch --untar opensearch/data-prepper
 helm fetch --untar opensearch-operator/opensearch-cluster
 helm fetch --untar open-telemetry/opentelemetry-collector
 helm fetch --untar open-telemetry/opentelemetry-demo
-helm fetch --untar seaweedfs/seaweedfs
 # helm fetch --untar headscale/headscale
 helm fetch --untar antmedia/antmedia
