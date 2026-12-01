@@ -19,7 +19,6 @@ main () {
   cd ${URBAN_DISCO_BASE_PATH}
   cd ${URBAN_DISCO_BASE_PATH}/charts
   git checkout sass-starter
-  git checkout urban-mosquitto
   helm fetch --untar haproxytech/kubernetes-ingress
   mv -v kubernetes-ingress haproxy-ingress
 }
